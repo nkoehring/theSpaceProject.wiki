@@ -1,5 +1,7 @@
 # Concept
 
+***
+
 ## What its all about
 
 Our game will be about spaceships, monsters, shooting stuff and fear.
