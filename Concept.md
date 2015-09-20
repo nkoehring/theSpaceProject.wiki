@@ -43,7 +43,6 @@ The ship has several requirements to be operational:
     * command bridge 
     * weapon slots 
     * engines
-    * hull 
 
     More on ship equipment here: [ship equipment and configuration](https://github.com/nkoehring/theSpaceProject/wiki/ship-equipment-and-configuration)
 * crew: The crew will boost the stats of your ship depending on their experience. Crew members can be hired in harbours
