@@ -39,13 +39,12 @@ All played missions, viewed stories and unlocked areas are for the host only. Th
 
 The ship has several requirements to be operational:
 
-* slot system: The ship consists of a body which is the base for the equipment. The equipment will be categorized in the following types:
-    * command bridge (exactly 1, required)
-    * weapon slots (1 to many, optional but heavily recommended)
-    * engines (exactly 1, required)
-    * hull (exactly 1, optional if you're awesome in dodging)
-    * special purpose (0 to a few. This can be shield generators, hangars, tractor beams, etc, optional)
-    * power supply (exactly 1, required)
+* slot system: The ship consists of a body which is the base for the equipment. The equipment can be for example:
+    * command bridge 
+    * weapon slots 
+    * engines
+    * hull
+More on ship equipment here: [ship equipment and configuration](https://github.com/nkoehring/theSpaceProject/wiki/ship-equipment-and-configuration)]
 * crew: The crew will boost the stats of your ship depending on their experience. Crew members can be hired in harbours
 * fuel: The power supply will need fuel. If the fuel is empty the ship is lost
 * fear: In the vast nothingness of the darkness wait endless horrors. The longer your ship is on its way the higher the fear level will rise. If the bar is full the next level will be reached. The following fear levels are possible:
