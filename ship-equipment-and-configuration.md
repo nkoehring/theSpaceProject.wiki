@@ -16,3 +16,7 @@ Weapon slots exists in 3 sizes:
 * small ( 20x20px )
 * medium ( 30x30px )
 * large ( 40x40px )
+
+## Bridge slot
+
+A ship has to have one bridge. The Area reserved for the bridge is 65x30px large.
