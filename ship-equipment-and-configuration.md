@@ -19,4 +19,4 @@ Weapon slots exists in 3 sizes:
 
 ## Bridge slot
 
-A ship has to have one bridge. The Area reserved for the bridge is 65x30px large.
+A ship has to have one bridge. The Area reserved for the bridge is 65x30px large. AS this is the highest point of the ship the bridge sprite can be larger and overlap parts of the ship.
